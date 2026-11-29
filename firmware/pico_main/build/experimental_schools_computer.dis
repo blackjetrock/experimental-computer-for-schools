@@ -617,7 +617,7 @@ Disassembly of section .text:
 
 2000036c <cli_version>:
 2000036c:	b510      	push	{r4, lr}
-2000036e:	2123      	movs	r1, #35	@ 0x23
+2000036e:	2124      	movs	r1, #36	@ 0x24
 20000370:	4b02      	ldr	r3, [pc, #8]	@ (2000037c <cli_version+0x10>)
 20000372:	4a03      	ldr	r2, [pc, #12]	@ (20000380 <cli_version+0x14>)
 20000374:	4803      	ldr	r0, [pc, #12]	@ (20000384 <cli_version+0x18>)
@@ -18057,7 +18057,7 @@ Disassembly of section .text:
 20009bac:	f005 fdc0 	bl	2000f730 <__wrap_putchar>
 20009bb0:	4ac6      	ldr	r2, [pc, #792]	@ (20009ecc <main+0x374>)
 20009bb2:	4bc7      	ldr	r3, [pc, #796]	@ (20009ed0 <main+0x378>)
-20009bb4:	2123      	movs	r1, #35	@ 0x23
+20009bb4:	2124      	movs	r1, #36	@ 0x24
 20009bb6:	48c7      	ldr	r0, [pc, #796]	@ (20009ed4 <main+0x37c>)
 20009bb8:	f005 fe86 	bl	2000f8c8 <__wrap_printf>
 20009bbc:	200a      	movs	r0, #10
@@ -64261,12 +64261,12 @@ Disassembly of section .data:
 200213da:	6203      	str	r3, [r0, #32]
 200213dc:	4660      	mov	r0, ip
 200213de:	bd10      	pop	{r4, pc}
-200213e0:	353a3231 	.word	0x353a3231
-200213e4:	36323a37 	.word	0x36323a37
+200213e0:	353a3131 	.word	0x353a3131
+200213e4:	31323a30 	.word	0x31323a30
 200213e8:	00000000 	.word	0x00000000
-200213ec:	20636544 	.word	0x20636544
-200213f0:	32203032 	.word	0x32203032
-200213f4:	00353230 	.word	0x00353230
+200213ec:	2079614d 	.word	0x2079614d
+200213f0:	32203531 	.word	0x32203531
+200213f4:	00363230 	.word	0x00363230
 200213f8:	7265560a 	.word	0x7265560a
 200213fc:	6e6f6973 	.word	0x6e6f6973
 20021400:	312e313a 	.word	0x312e313a
