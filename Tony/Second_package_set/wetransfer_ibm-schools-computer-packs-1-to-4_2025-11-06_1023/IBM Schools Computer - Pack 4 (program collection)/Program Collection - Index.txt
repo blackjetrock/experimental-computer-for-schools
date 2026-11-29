@@ -1,0 +1,39 @@
+Program Collection
+
+#01	Find HCF,LCM for given number
+	Written 13Dec1967, for the original prototype
+	see also Student Handouts #04 (HCF,LCM program)
+
+#02	Fibonacci numbers Mk1 10May1969
+#03	Fibonacci numbers 11May1969
+#04	Arithmetic progression
+#05 Ohm's law
+#06	Calculate pi 11May1969
+#07	Linear equations
+#08	Number to any base
+#09	Cosine, Sine, Tangent
+#10	Odds and Evens
+#11
+#12	Cricket averages
+
+#13	Electricity bill
+
+#14	Monkey and the coconut
+#15	Calculate pi 14Jun1969 (alternative to 11May version)
+#16	Swap sort
+#17	Matrix multiplication
+
+#18	Standard deviation 22Jun1969
+
+#19	Standard deviation 17Feb1970
+
+#20	August Toepler's square root
+#21	August Toepler's square root, slow version
+
+#22	Swap sort (this may be part of #16)
+#23	Polynomials
+#24	Quadratic equations
+#25	Logarithms, base 10
+
+#26	Random number generator extracode
+#27 Example use of random number extracode
